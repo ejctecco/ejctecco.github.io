@@ -30,7 +30,7 @@ export const proyectos = [
       'Hook que protege main/develop: sin push forzado ni commits directos.',
     ],
     stack: ['Claude Code', 'Subagentes', 'Skills', 'Hooks', 'Node.js', 'Git'],
-    repo: '',
+    repo: 'https://github.com/ejctecco/claude-equipo-agentes',
   },
   {
     nombre: 'ERP modular',
