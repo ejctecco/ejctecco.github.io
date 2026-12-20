@@ -30,7 +30,7 @@ export const proyectos = [
       'Hook que protege main/develop: sin push forzado ni commits directos.',
     ],
     stack: ['Claude Code', 'Subagentes', 'Skills', 'Hooks', 'Node.js', 'Git'],
-    repo: '',
+    repo: 'https://github.com/ejctecco/claude-equipo-agentes',
   },
   {
     nombre: 'ERP modular',
@@ -44,7 +44,7 @@ export const proyectos = [
       'Entorno completo con Docker Compose.',
     ],
     stack: ['Java 25', 'Spring Boot 4', 'Gradle', 'PostgreSQL', 'MongoDB', 'Redis', 'Docker'],
-    repo: 'https://github.com/Tecco2020/erp-spring-boot-java21',
+    repo: '', // TODO: el repo de Tecco2020 es privado o no existe (404); poner el enlace cuando sea público
   },
   {
     nombre: 'Agenda online',
